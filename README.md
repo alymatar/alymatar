@@ -10,6 +10,7 @@ I build REST APIs with Python, Flask and PostgreSQL: authentication, role-based 
 
 - **[Flask Authentication & Authorization API](https://github.com/alymatar/Flask-authorization-and-authentication)**: JWT and database-backed sessions, bcrypt, and role-based access control built from scratch, with an admin API and pytest tests.
 - **[Expense Analytics CLI](https://github.com/alymatar/expense-analytics-cli)**: a Python expense tracker with category analytics, CSV storage and unit tests.
+- **[Clinic telegram bot](https://github.com/alymatar/Clinic-telegram-bot)**: a Telegram ai agent that handles the patients.
 
 ## Contact
 
